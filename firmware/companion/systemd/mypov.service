@@ -1,0 +1,14 @@
+# Starts the status light at boot (green = ready). Missions are started by
+# hand over SSH for now:  cd ~/my-pov/firmware/companion && sudo python3 -m mypov selfie
+[Unit]
+Description=my-pov status light
+After=multi-user.target
+
+[Service]
+WorkingDirectory=/home/pi/my-pov/firmware/companion
+ExecStart=/usr/bin/python3 -c "import time; from mypov.led import StatusLight, State; l=StatusLight(); l.set(State.READY); time.sleep(1e9)"
+Restart=on-failure
+User=root
+
+[Install]
+WantedBy=multi-user.target

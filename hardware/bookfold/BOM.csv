@@ -1,0 +1,24 @@
+item,category,qty,unit_price,currency,line_total_cad,weight_each_g,price_status,source,notes
+MicoAir H743 V2 AIO 35A (FC + 4-in-1 ESC),Flight,1,105.99,CAD,105.99,10,Quoted,https://rotorvillage.ca/micoair-h743-v2-aio-35a/,ArduPilot H7 all-in-one; 25.5 mm mount
+iFlight Xing2 1404 3800KV motor,Flight,4,15.58,USD,86.00,8.5,Check,https://rotorvillage.ca/iflight-xing2-1404-3800kv-motor/,Price shown in USD on site; may need 1604 after thrust test
+Gemfan D76 76 mm 5-blade ducted props (set of 4),Flight,3,8.00,CAD,24.00,12,Check,,Not yet found in stock in Canada
+GNB 650mAh 4S 120C HV LiPo XT30,Power,3,21.99,CAD,65.97,70,Quoted,https://rotorvillage.ca/gnb-650mah-4s-120c-hv-lipo-xt30,63x30x21 mm
+Matek BEC 5V 5A,Power,1,21.45,CAD,21.45,5,Quoted,rotorvillage.ca,Pi + LED supply
+Raspberry Pi Zero 2 W,Brain,1,21.00,CAD,21.00,10,Quoted,https://pishop.ca,Companion computer
+microSD 32 GB,Brain,1,15.00,CAD,15.00,1,Estimate,,
+Raspberry Pi Camera Module 3 Wide,Camera,1,55.00,CAD,55.00,4,Check,https://pishop.ca,
+Pi Zero camera cable 22-to-15 pin,Camera,1,5.00,CAD,5.00,1,Estimate,https://pishop.ca,
+Matek M10Q-5883 GPS + compass,Navigation,1,55.99,CAD,55.99,8,Quoted,rotorvillage.ca,
+RadioMaster RP1 V2 ELRS receiver,Control,1,27.99,CAD,27.99,2,Quoted,rotorvillage.ca,
+Adafruit NeoPixel Stick 8x WS2812,Status light,1,9.95,CAD,9.95,2.6,Estimate,https://leeselectronic.com,Status light
+6x3 mm N52 magnets (pack),Frame,1,10.00,CAD,10.00,5,Estimate,,8 used
+2 mm steel rod 300 mm,Frame,2,4.00,CAD,8.00,4.3,Estimate,,Hinge pins cut to 176 mm
+Screws + heat-set inserts kit M2/M2.5/M3,Frame,1,25.00,CAD,25.00,8,Estimate,,
+Wiring: silicone wire / XT30 / heat shrink / strap,Power,1,20.00,CAD,20.00,10,Estimate,rotorvillage.ca,
+3D-printed parts (spine / 2 duct halves / lid) PETG,Frame,1,0.00,CAD,0.00,146,Estimate,Western Engineering printers,115 cm3
+PETG filament 1 kg,Frame,1,28.00,CAD,28.00,,Estimate,,Reprints
+RadioMaster Pocket ELRS radio,Ground gear,1,99.99,CAD,99.99,,Quoted,rotorvillage.ca,
+RadioMaster 18650 cells x2,Ground gear,1,17.99,CAD,17.99,,Quoted,rotorvillage.ca,
+ToolkitRC M6AC charger,Ground gear,1,88.99,CAD,88.99,,Quoted,rotorvillage.ca,
+LiPo storage bag,Safety,1,14.99,CAD,14.99,,Quoted,rotorvillage.ca,
+Smoke stopper XT30,Safety,1,11.99,CAD,11.99,,Quoted,rotorvillage.ca,

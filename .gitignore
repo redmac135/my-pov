@@ -1,0 +1,6 @@
+# SolidWorks temp/lock files
+~$*
+*.SLDBAK
+__pycache__/
+*.pyc
+photos/
