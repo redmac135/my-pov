@@ -63,17 +63,19 @@ to the T-Motor 1604 3800KV (same mount, sold at Rotor Village).
 `export/` has STL for printing and STEP for other CAD tools.
 
 Small parts are all in `BOM.csv`: hinge pins (music wire), 10 magnets (2 clasp, 8 open detent),
-CA glue, M2/M2.5/M3 screws, 20 and 26 AWG wire, XT30, heat shrink, strap,
-capacitor, mounting tape.
+M2/M2.5/M3 screws, XT30, strap, capacitor.
 
-### Tools (also in `BOM.csv`, category Tools)
+### Equipment and supplies (end of `BOM.csv`)
 
-Soldering iron with stand, 63/37 solder, flux pen, multimeter kit (with
-wire strippers and pliers), hex drivers 1.5/2.0/2.5 mm, flush cutters,
-tweezers, 2.5 mm and 7/64 in drill bits. Charging needs the XT60-to-XT30
-adapter (listed) because the charger output is XT60.
+- **Equipment** (reusable tools): soldering iron with stand, hex drivers
+  1.5/2.0/2.5 mm, flush cutters and tweezers, wire strippers, 2.5 mm and
+  7/64 in drill bits.
+- **Supplies** (used up in the build): 63/37 solder, flux pen, 20 and 26 AWG
+  silicone wire, heat shrink, CA glue, mounting tape, zip ties, Kapton tape.
+- Charging needs the XT60-to-XT30 adapter (in Ground gear) because the
+  charger output is XT60.
 
-Assumed you already have: a computer, a USB-C data cable (FC setup in
+Assumed you already have: a multimeter, a computer, a USB-C data cable (FC setup in
 Mission Planner) and a microSD card reader (to flash the Pi).
 
 **Cutting the music wire:** it is spring steel and will chip normal
