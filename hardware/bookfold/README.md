@@ -54,15 +54,15 @@ to the T-Motor 1604 3800KV (same mount, sold at Rotor Village).
 
 | File | Qty | Notes |
 |---|---|---|
-| `cad/parts/bookfold_spine.SLDPRT` | 1 | Electronics bay 176 x 52 x 30 mm. FC standoffs (25.5 mm), Pi standoffs, camera window, hinge rods with 2.6 mm pin holes, stop-arm slots, motor-wire ports, LED wire hole |
-| `cad/parts/bookfold_duct_half.SLDPRT` | 2 | Same part both sides (second rotated 180 deg). R20 rounded pod, 1.2 mm shell, centre spar, 4-spoke motor hubs (9 x 9 M2), hinge knuckles, 2 stop arms, clasp magnet pocket |
+| `cad/parts/bookfold_spine.SLDPRT` | 1 | Electronics bay 176 x 52 x 30 mm. FC standoffs (25.5 mm), Pi standoffs, camera window, hinge rods with 2.6 mm pin holes, stop-arm slots and swing windows, 4 open-detent magnet pockets, motor-wire ports, LED wire hole |
+| `cad/parts/bookfold_duct_half.SLDPRT` | 2 | Same part both sides (second rotated 180 deg). Open frame: solid duct ring round each prop + R20 rounded rim, joined by 2.4 mm struts (no top or bottom skin). 4-spoke motor hubs (9 x 9 M2), hinge knuckles, 2 stop arms 5 mm thick with detent magnet pockets, clasp magnet post |
 | `cad/parts/bookfold_lid.SLDPRT` | 1 | Locating lip, strap slots, XT30 and GPS wire holes |
 | `cad/parts/bookfold_hinge_pin_2x176.SLDPRT` | 2 | 3/32 in music wire cut to 176 mm |
 | `cad/reference/*` | | Bought parts at datasheet size, to check fit |
 
 `export/` has STL for printing and STEP for other CAD tools.
 
-Small parts are all in `BOM.csv`: hinge pins (music wire), 2 clasp magnets,
+Small parts are all in `BOM.csv`: hinge pins (music wire), 10 magnets (2 clasp, 8 open detent),
 CA glue, M2/M2.5/M3 screws, wire, XT30, heat shrink, strap.
 
 ## Joints and limits
@@ -75,8 +75,15 @@ mate on its pin and a distance mate along it, plus an angle mate
   the spine wall and rest on the spine floor when the pod is flat. Lift
   pushes the arms down onto the floor, so thrust holds it open. Checked in
   the CAD: open = touching, 5 deg past flat = clash.
-- **Folds the full 90 deg** with no clashes (checked at 0, 20, 45, 70, 90 deg
-  on both sides).
+- **Stays open with no thrust.** Each stop arm has a 1/4 in magnet glued
+  in a 4 mm deep pocket on its underside; a second magnet sits in the
+  spine floor under it, standing 1.3 mm proud into that pocket (0.1 mm
+  gap). Opposite poles facing. Two detents hold about 65 N·mm per pod
+  against roughly 30 N·mm of pod weight, so the pods click open and stay
+  there at idle and on the ground, and the pin play cannot rattle. A light
+  push (under 1 N at the pod tip) folds it.
+- **Folds the full 90 deg** with no clashes (checked at 0, 15, 45, 60, 75, 90 deg
+  on both sides). The thicker arms swing through windows in the spine walls.
 - **Closed.** One 1/4 in magnet in each pod's outer end pulls the two
   pods together (glue them in opposite poles facing).
 - SolidWorks limit-angle mates are not available through the CAD tool used
@@ -95,6 +102,8 @@ compensation in the slicer.
 | Hinge pin in pod knuckles | 2.8 mm | 3/32 in wire, 2.38 mm | free spin (~0.25 mm after print) |
 | Hinge pin in spine rods | 2.6 mm | 2.38 mm | snug; wick CA in at the spine ends to lock the pin |
 | Clasp magnet pocket | 6.7 mm x 2.8 deep | 6.35 x 2.54 mm | press/glue fit, sits flush |
+| Detent pocket, stop arm | 6.7 mm x 4.0 deep | 6.35 x 2.54 mm | glue to the pocket roof |
+| Detent pocket, spine floor | 6.7 mm x 1.2 deep | 6.35 x 2.54 mm | glue in, stands 1.3 mm proud |
 | Motor screws | 2.4 mm | M2 | clearance |
 | Motor shaft/bearing boss | 6.0 mm | ~5 mm boss | clearance |
 | Lid lip in spine bay | 172.2 x 48.2 | bay 172.8 x 48.8 | 0.3 mm per side slip fit |
@@ -127,9 +136,13 @@ drill rather than scaling the part.
    rattles.
 4. **Camera bracket.** The window allows the 20 deg tilt; the tilted
    bracket is not modelled yet.
-5. **Stop arms are 1.9 mm thick.** Calculated stress at full thrust is about
-   10 MPa (PETG yields near 50 MPa), so about 5x margin. Print them with the
-   layers running along the arm (as the pod prints) for strength.
+5. **Stop arms (now 5 mm thick, 13.5 mm long).** All the lift goes into
+   the two stop arms per pod. At full thrust (about 300 g per motor) the
+   pod pushes about 0.44 N·m about the hinge, so each arm root carries
+   about 0.22 N·m. At the old 1.9 mm that is about 18 MPa, under 3x margin
+   on printed PETG and not enough for a hard punch-out or a crash. At 5 mm
+   it is about 2.6 MPa (over 15x). Longer arms also cut the floor contact
+   force and pin load. Layers run along the arm as the pod prints.
 6. **Battery and GPS stick up 22 mm** above the spine; closed it still
    shelves like a book, just with a bump on the spine edge.
 7. **Flight control.** Non-square motor layout (86 x 148 mm) needs the
