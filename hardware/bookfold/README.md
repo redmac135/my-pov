@@ -1,72 +1,112 @@
 # Book-fold selfie drone, v1
 
-A quadcopter whose four props sit inside ducts. The two duct halves hinge
-off a central spine and fold down like a book. In flight the props push
-the halves up against the spine, so lift holds the drone open; magnets
-hold it open on the ground.
+A quadcopter whose four 76 mm props sit fully inside rounded duct pods.
+The two pods hinge off a central spine and fold down like a book. Closed,
+the pod tops are flat covers, so it stands on a shelf like a book.
 
 ![Open](images/bookfold_open_isometric.png)
-![Folded](images/bookfold_closed_isometric.png)
+![Half folded](images/bookfold_halfway_isometric.png)
+![Closed](images/bookfold_closed_isometric.png)
 
-## Size and weight (from the CAD)
+## Size and weight
 
-| | Open | Folded |
+| | Open | Closed |
 |---|---|---|
-| Length (front to back) | 179 mm | 179 mm |
-| Width | 228 mm | 59 mm |
-| Height (with battery) | 78 mm | 141 mm |
+| Length (front to back) | 181 mm | 181 mm |
+| Width | 236 mm | 59 mm (hinge pins); covers are 52 mm apart |
+| Height (with battery) | 78 mm | 145 mm |
 
-- Motor layout: 86 x 144 mm rectangle. 76 mm props in 80 mm ducts (2 mm tip gap).
-- Printed plastic: 115 cm3, about 146 g in PETG.
-- All-up weight estimate: **about 337 g** (see `BOM.csv`). That is over 250 g,
-  so the drone must be registered and flown with a Transport Canada Basic
-  certificate.
+- Motor layout 86 x 148 mm. 76 mm props in 80 mm bores (2 mm tip gap),
+  fully enclosed top to bottom by the 25 mm deep pod.
+- Printed plastic 151 cm3, about 192 g in PETG (pods 61 g each).
+- All-up weight **about 385-390 g**. Over 250 g: register the drone and fly
+  with a Transport Canada Basic certificate.
+
+## Lift and safety factor
+
+| | |
+|---|---|
+| Thrust, 1404 3800KV on 4S, 3 in prop | about 300 g per motor (T-Hobby test data) |
+| Total thrust | about 1200 g (1000 g if the duct props come in 15% low) |
+| All-up weight | about 390 g |
+| Thrust-to-weight | **2.6 to 3.1** |
+| Hover throttle | roughly 35-40% |
+
+2.5 is the usual minimum for a camera quad that has to fight gusts; 3 is
+comfortable. If the thrust test on one motor comes in under 250 g, switch
+to the T-Motor 1604 3800KV (same mount, sold at Rotor Village).
+
+## Centre of mass
+
+- **Horizontal (what matters most).** The CoM has to sit at the centre of
+  the four motors or the drone leans and the FC fights it with uneven
+  throttle. With everything as modelled, centring the battery about 5 mm
+  forward of the spine centre puts the CoM within 1 mm of the motor
+  centre. Mark that spot on the lid and strap the pack there. Check by
+  balancing on two fingertips under the hinge pins before the first flight.
+- **Vertical.** CoM is about 10 mm above the prop plane (the battery sits on
+  top). For a multirotor that is fine: low CoM is not the stability source
+  like it is for a car; the FC holds attitude. Very high CoM makes it more
+  twitchy in gusts, very low makes it slow to tilt. Within ~20 mm of the
+  prop plane is the normal range.
 
 ## Parts
 
 | File | Qty | Notes |
 |---|---|---|
-| `cad/parts/bookfold_spine.SLDPRT` | 1 | Electronics bay, 176 x 52 x 30 mm. FC standoffs (25.5 mm), Pi standoffs (58 x 23), camera window, hinge knuckles, magnet holes, motor-wire ports, LED wire hole |
-| `cad/parts/bookfold_duct_half.SLDPRT` | 2 | Same part both sides (second one is rotated 180 degrees). Two ducts, motor hubs (9 x 9 M2), hinge knuckles, stop rail with magnet pockets |
-| `cad/parts/bookfold_lid.SLDPRT` | 1 | Locating lip, battery strap slots, XT30 and GPS wire holes |
-| `cad/parts/bookfold_hinge_pin_2x176.SLDPRT` | 2 | 2 mm steel rod cut to 176 mm |
-| `cad/reference/*` | | Bought parts modelled from datasheet dimensions to check fit |
+| `cad/parts/bookfold_spine.SLDPRT` | 1 | Electronics bay 176 x 52 x 30 mm. FC standoffs (25.5 mm), Pi standoffs, camera window, hinge rods with 2.6 mm pin holes, stop-arm slots, motor-wire ports, LED wire hole |
+| `cad/parts/bookfold_duct_half.SLDPRT` | 2 | Same part both sides (second rotated 180 deg). R20 rounded pod, 1.2 mm shell, centre spar, 4-spoke motor hubs (9 x 9 M2), hinge knuckles, 2 stop arms, clasp magnet pocket |
+| `cad/parts/bookfold_lid.SLDPRT` | 1 | Locating lip, strap slots, XT30 and GPS wire holes |
+| `cad/parts/bookfold_hinge_pin_2x176.SLDPRT` | 2 | 3/32 in music wire cut to 176 mm |
+| `cad/reference/*` | | Bought parts at datasheet size, to check fit |
 
-Print files are in `export/` (STL for printing, STEP for other CAD tools).
+`export/` has STL for printing and STEP for other CAD tools.
 
-## Assembly and joints
+Small parts are all in `BOM.csv`: hinge pins (music wire), 2 clasp magnets,
+CA glue, M2/M2.5/M3 screws, wire, XT30, heat shrink, strap.
 
-`cad/bookfold_assembly.SLDASM` has every bought part placed. The spine is
-fixed; each half has a concentric mate on its hinge pin and a distance
-mate along the pin, so it can only rotate about the hinge. Drag a half to
-fold it. Bought parts are locked to the part they mount on.
+## Joints and limits
 
-Checked with interference detection: **no clashes open, no clashes folded**.
+`cad/bookfold_assembly.SLDASM`: spine fixed; each pod has a concentric
+mate on its pin and a distance mate along it, plus an angle mate
+(`Angle1`, `Angle2`) you can edit to see any fold position.
 
-## Layout decisions
+- **Cannot pass flat.** Two stop arms on each pod reach through slots in
+  the spine wall and rest on the spine floor when the pod is flat. Lift
+  pushes the arms down onto the floor, so thrust holds it open. Checked in
+  the CAD: open = touching, 5 deg past flat = clash.
+- **Folds the full 90 deg** with no clashes (checked at 0, 20, 45, 70, 90 deg
+  on both sides).
+- **Closed.** One 1/4 in magnet in each pod's outer end pulls the two
+  pods together (glue them in opposite poles facing).
+- SolidWorks limit-angle mates are not available through the CAD tool used
+  here; the physical stop arms are the real limit. To show it in the GUI,
+  replace each angle mate with a Limit Angle mate, 0 to 90 deg.
 
-- **Battery on the lid**, not under the spine: the folded ducts fill the
-  space under the spine.
-- **Spine 52 mm wide**: the folded ducts (25 mm deep each) meet in the
-  middle with 2 mm to spare.
-- **Spine 30 mm tall**: the 24 mm camera board needs to stand up behind the
-  front window.
-- **Status light** (8 x WS2812 stick) on the rear face, facing the user
-  when the drone is out taking the photo.
+## Printing
 
-## Open issues
+- PETG, 0.4 mm nozzle, 3 walls (1.2 mm = the shell), 15% gyroid, 0.2 mm
+  layers.
+- Pods print open side down (flat on the bed) with no supports except under
+  the hinge knuckles. Spine prints floor down.
+- Ream the pin holes with a 2.6 mm (or 7/64 in) drill so the wire turns
+  freely in the pods and is a snug fit in the spine.
 
-1. **Weight.** 337 g estimated. Ways down: thinner duct plate (1.2 to
-   0.8 mm), lighter lid, LW-PLA ducts, a 3S pack. Under 250 g is unlikely
-   with this camera and GPS.
-2. **Motors.** Gemfan rates the D76 prop for 1408-1606 motors; the 1404 is
-   light but may be weak. Thrust-test before buying four.
-3. **Hinge stop.** The stop rail rests on the spine wall when open. No
-   mate limits in the model, so the CAD lets it swing past; the real part
-   stops on the wall.
-4. **Camera tilt.** The window allows the 20 degree tilt but there is no
-   tilted bracket yet; lens position on the reference part is approximate.
-5. **Dimensions to verify** with parts in hand: camera mounting holes,
-   GPS size, prop hub.
-6. **Flight control.** Non-square motor layout and ducted props: needs
-   tuning and possibly a custom motor matrix in ArduPilot.
+## Design review (open items)
+
+1. **Thrust test first.** Bolt one motor + duct prop to a kitchen scale
+   before ordering four. Target 280 g+ at full throttle.
+2. **Prop shaft.** Rotor Village lists the DT76 with a 5 mm hole; other
+   shops say 1.5 mm T-mount. Ask before ordering.
+3. **Lid retention.** The lid lip locates it and the battery strap holds
+   it, but the lid does not screw down yet. Add two M2 screws if it
+   rattles.
+4. **Camera bracket.** The window allows the 20 deg tilt; the tilted
+   bracket is not modelled yet.
+5. **Stop arms are 1.9 mm thick.** Calculated stress at full thrust is about
+   10 MPa (PETG yields near 50 MPa), so about 5x margin. Print them with the
+   layers running along the arm (as the pod prints) for strength.
+6. **Battery and GPS stick up 22 mm** above the spine; closed it still
+   shelves like a book, just with a bump on the spine edge.
+7. **Flight control.** Non-square motor layout (86 x 148 mm) needs the
+   ArduPilot motor matrix set and a PID tune.

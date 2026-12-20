@@ -37,7 +37,7 @@ ArduPilot simulator first.
 
 - FC UART (any free one, e.g. UART2) TX/RX to Pi GPIO15/GPIO14, plus GND.
   Set that port to `SERIALx_PROTOCOL = 2` (MAVLink2), `SERIALx_BAUD = 921`.
-- NeoPixel stick DIN to Pi GPIO18, 5 V and GND from the 5 V BEC.
+- NeoPixel RGBW Mini Button (single LED) DIN to Pi GPIO18, 5 V and GND from the 5 V BEC.
 - Camera ribbon to the Pi's camera connector (22-pin Zero cable).
 
 ## Try it in the simulator (laptop)

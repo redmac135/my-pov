@@ -1,7 +1,7 @@
 # Thompson Innovation Fund application: my-pov
 
 **Applicant:** Ethan, 2nd-year Western Engineering student (principal investigator)
-**Funding requested:** $940 CAD
+**Funding requested:** $910 CAD
 **Repository:** https://github.com/redmac135/my-pov (MIT license)
 
 ## The idea
@@ -26,11 +26,11 @@ gear. The frame prints on the Western Engineering printers.
 
 | | CAD |
 |---|---|
-| Parts and ground gear (BOM) | $818 |
-| 15% spare for crash replacements | $122 |
-| **Total requested** | **$940** |
+| Parts and ground gear (BOM) | $790 |
+| 15% spare for crash replacements | $120 |
+| **Total requested** | **$910** |
 
-(Without the radio, charger and LiPo gear: about $670.)
+(Without the radio, charger and LiPo gear: about $560.)
 
 ## How success will be measured
 
@@ -50,6 +50,6 @@ gear. The frame prints on the Western Engineering printers.
 
 ## Safety and rules
 
-About 340 g, so the drone will be registered and flown with a Transport
+About 390 g, so the drone will be registered and flown with a Transport
 Canada Basic pilot certificate, in line of sight and away from bystanders
 until proven. A pilot can always take over from the radio.

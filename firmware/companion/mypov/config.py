@@ -10,8 +10,9 @@ class Config:
     mavlink_url: str = "/dev/serial0"
     mavlink_baud: int = 921600
 
-    # Status light: Adafruit NeoPixel Stick (8 x WS2812) on GPIO18.
-    led_count: int = 8
+    # Status light: one Adafruit NeoPixel RGBW Mini Button (SK6812) on GPIO18.
+    led_count: int = 1
+    led_rgbw: bool = True
     led_pin: int = 18
     led_brightness: float = 0.6  # 0..1, bright enough to see in daylight
 

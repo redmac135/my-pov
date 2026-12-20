@@ -1,24 +1,31 @@
-item,category,qty,unit_price,currency,line_total_cad,weight_each_g,price_status,source,notes
-MicoAir H743 V2 AIO 35A (FC + 4-in-1 ESC),Flight,1,105.99,CAD,105.99,10,Quoted,https://rotorvillage.ca/micoair-h743-v2-aio-35a/,ArduPilot H7 all-in-one; 25.5 mm mount
-iFlight Xing2 1404 3800KV motor,Flight,4,15.58,USD,86.00,8.5,Check,https://rotorvillage.ca/iflight-xing2-1404-3800kv-motor/,Price shown in USD on site; may need 1604 after thrust test
-Gemfan D76 76 mm 5-blade ducted props (set of 4),Flight,3,8.00,CAD,24.00,12,Check,,Not yet found in stock in Canada
-GNB 650mAh 4S 120C HV LiPo XT30,Power,3,21.99,CAD,65.97,70,Quoted,https://rotorvillage.ca/gnb-650mah-4s-120c-hv-lipo-xt30,63x30x21 mm
-Matek BEC 5V 5A,Power,1,21.45,CAD,21.45,5,Quoted,rotorvillage.ca,Pi + LED supply
-Raspberry Pi Zero 2 W,Brain,1,21.00,CAD,21.00,10,Quoted,https://pishop.ca,Companion computer
-microSD 32 GB,Brain,1,15.00,CAD,15.00,1,Estimate,,
-Raspberry Pi Camera Module 3 Wide,Camera,1,55.00,CAD,55.00,4,Check,https://pishop.ca,
-Pi Zero camera cable 22-to-15 pin,Camera,1,5.00,CAD,5.00,1,Estimate,https://pishop.ca,
-Matek M10Q-5883 GPS + compass,Navigation,1,55.99,CAD,55.99,8,Quoted,rotorvillage.ca,
-RadioMaster RP1 V2 ELRS receiver,Control,1,27.99,CAD,27.99,2,Quoted,rotorvillage.ca,
-Adafruit NeoPixel Stick 8x WS2812,Status light,1,9.95,CAD,9.95,2.6,Estimate,https://leeselectronic.com,Status light
-6x3 mm N52 magnets (pack),Frame,1,10.00,CAD,10.00,5,Estimate,,8 used
-2 mm steel rod 300 mm,Frame,2,4.00,CAD,8.00,4.3,Estimate,,Hinge pins cut to 176 mm
-Screws + heat-set inserts kit M2/M2.5/M3,Frame,1,25.00,CAD,25.00,8,Estimate,,
-Wiring: silicone wire / XT30 / heat shrink / strap,Power,1,20.00,CAD,20.00,10,Estimate,rotorvillage.ca,
-3D-printed parts (spine / 2 duct halves / lid) PETG,Frame,1,0.00,CAD,0.00,146,Estimate,Western Engineering printers,115 cm3
-PETG filament 1 kg,Frame,1,28.00,CAD,28.00,,Estimate,,Reprints
-RadioMaster Pocket ELRS radio,Ground gear,1,99.99,CAD,99.99,,Quoted,rotorvillage.ca,
-RadioMaster 18650 cells x2,Ground gear,1,17.99,CAD,17.99,,Quoted,rotorvillage.ca,
-ToolkitRC M6AC charger,Ground gear,1,88.99,CAD,88.99,,Quoted,rotorvillage.ca,
-LiPo storage bag,Safety,1,14.99,CAD,14.99,,Quoted,rotorvillage.ca,
-Smoke stopper XT30,Safety,1,11.99,CAD,11.99,,Quoted,rotorvillage.ca,
+item,category,qty,unit_price,currency,line_total_cad,weight_each_g,weight_in_air_g,price_status,source,notes
+MicoAir H743 V2 AIO 35A (FC + 4-in-1 ESC),Flight,1,105.99,CAD,105.99,10,10,Quoted,https://rotorvillage.ca/micoair-h743-v2-aio-35a/,"ArduPilot H7 all-in-one, 25.5 mm mount matches the spine standoffs."
+iFlight Xing2 1404 3800KV motor,Flight,4,21.99,CAD,87.96,8.5,34.0,Quoted,https://rotorvillage.ca/iflight-xing2-1404-3800kv-motor/,"9x9 M2 mount, 1.5 mm shaft. ~300 g thrust each on 4S with 3 in props."
+HQProp DT76MMX3 V2 ducted props (2CW+2CCW),Flight,3,3.99,CAD,11.97,12,12,Quoted,https://rotorvillage.ca/hqprop-duct-dt76mmx3-v2-2cw-2ccw/,76 mm for the 80 mm ducts (2 mm tip gap). Weight counts one set. Confirm 1.5 mm T-mount with Rotor Village before ordering.
+GNB 650mAh 4S 120C HV LiPo (XT30),Power,3,21.99,CAD,65.97,75,75,Quoted,https://rotorvillage.ca/gnb-650mah-4s-120c-hv-lipo-xt30,"63x30x21 mm, strapped to the lid centred ~5 mm forward of the spine centre (balance). Weight counts one pack."
+Matek Micro BEC 6-60V (set to 5 V),Power,1,11.99,CAD,11.99,2,2,Quoted,https://rotorvillage.ca/matek-micro-bec-6-60v-5v-9v-12v/,"5 V for the Pi, camera and status LED (<1 A total)."
+Raspberry Pi Zero 2 W,Brain,1,21.0,CAD,21.0,10,10,Quoted,https://www.pishop.ca/product/raspberry-pi-zero-2-w/,"Companion computer: runs the firmware, talks MAVLink to the FC."
+microSD 32 GB Class 10,Brain,1,19.95,CAD,19.95,0.5,0.5,Quoted,https://www.pishop.ca/product/class-10-microsd-card-32-gb-blank/,Pi OS and photos.
+Raspberry Pi Camera Module 3 Wide,Camera,1,50.95,CAD,50.95,4,4,Quoted,https://www.pishop.ca/product/raspberry-pi-camera-module-3-wide/,"12 MP, 120 deg, autofocus. Fixed 20 deg down behind the front window."
+"Raspberry Pi camera cable 22-pin to 15-pin, 200 mm",Camera,1,3.45,CAD,3.45,1,1,Quoted,https://www.raspberrypi.com/products/camera-cable/,Zero uses the small 22-pin connector. Official cable; PiShop is the Canadian approved reseller.
+GEPRC M10Q GPS + QMC5883L compass,Navigation,1,33.99,CAD,33.99,7.8,7.8,Quoted,https://rotorvillage.ca/geprc-m10q-gps/,"Position hold, return-to-home, fly-out-and-back. 22x22 mm, on the lid at the rear."
+RadioMaster RP1 V2 ELRS receiver,Control,1,27.99,CAD,27.99,2,2,Quoted,https://rotorvillage.ca/radiomaster-rp1-v2-tcxo-expresslrs-2-4ghz-receiver/,Manual control and safety override.
+"NeoPixel RGBW Mini Button PCB (pack of 10, 1 used)",Status light,1,8.45,CAD,8.45,0.5,0.5,Quoted,https://www.pishop.ca/product/neopixel-rgbw-mini-button-pcb-pack-of-10/,Single bright RGBW status light on the rear face; spares for repairs.
+Rare-earth disc magnet 1/4 x 1/10 in (99K31.01),Frame,4,0.82,CAD,3.28,0.6,0.6,Quoted,https://www.leevalley.com/en-ca/shop/hardware/rare-earth-magnets/magnets/disc/32065-rare-earth-circular-magnets,"2 used as the book clasp (one per pod, opposite poles), 2 spare. Pocket is 6.5 mm."
+"K&S 3/32 in music wire, 36 in, pack of 2 (hinge pins)",Frame,1,5.49,CAD,5.49,12.2,12.2,Quoted,https://sunwardhobbies.ca/3-32-pack-of-2-music-wire-36-long-ks-engineering-506,Cut 2 pins at 176 mm. Holes are 2.6 mm.
+"C-Bond thin CA glue, 60 g",Frame,1,9.9,CAD,9.9,,,Quoted,https://www.leevalley.com/en-ca/shop/tools/supplies/adhesives/glue/119184-c-bond-thin-ca-glue,Magnets and pin ends. Same Lee Valley order as the magnets. Made in Canada.
+"M3 x 8 screws, 8 pack (FC)",Frame,1,1.58,CAD,1.58,1.5,1.5,Quoted,https://rotorvillage.ca/m3/,FC to spine standoffs.
+"M2 screws, 8 pack (motors, M2x6)",Frame,2,1.8,CAD,3.6,1,2,Quoted,https://rotorvillage.ca/,4 per motor. Keep to 6 mm so they do not touch the windings.
+Brass M2.5 screw + standoff kit (Pi),Frame,1,17.95,CAD,17.95,2,2,Quoted,https://www.pishop.ca/,Pi Zero to spine standoffs; leftovers are spares.
+20 AWG silicone wire (per ft),Power,3,0.98,CAD,2.94,3,9,Quoted,https://rotorvillage.ca/20awg-silicone-wire-1-foot/,Battery leads and BEC feed.
+Amass XT30 pigtail,Power,1,2.79,CAD,2.79,2,2,Quoted,https://rotorvillage.ca/,Battery connector to the FC.
+Heat shrink set,Power,1,7.99,CAD,7.99,,,Quoted,https://rotorvillage.ca/,
+Rotor Village 200 mm grippy LiPo strap (2 pcs),Power,1,5.99,CAD,5.99,3,3,Quoted,https://rotorvillage.ca/rotor-village-200mm-grippy-lipo-strap-2pcs/,Through the lid slots.
+"3D-printed parts: spine, 2 duct pods, lid (PETG)",Frame,1,0,CAD,0,192,192,Estimate,Western Engineering,151 cm3 from the CAD at 1.27 g/cm3 (pods 61 g each). Free on uni printers.
+Canadian-made PETG+ filament 1 kg,Frame,1,24.99,CAD,24.99,,,Quoted,https://ca.robotshop.com/products/3d-printing-canada-usa-orange-canadian-made-petg-filament-175mm-1-kg,Reprints and iterations.
+RadioMaster Pocket ELRS radio,Ground gear,1,99.99,CAD,99.99,,,Quoted,https://rotorvillage.ca/radiomaster-pocket-transmitter-elrs-transparent-edition/,
+RadioMaster 18650 3200mAh cells (2 pcs),Ground gear,1,17.99,CAD,17.99,,,Quoted,https://rotorvillage.ca/radiomaster-pocket-18650-3200mah-3-7v-battery-2pcs/,For the radio.
+ToolkitRC M6AC 1-6S 15A charger,Ground gear,1,88.99,CAD,88.99,,,Quoted,https://rotorvillage.ca/toolkitrc-m6ac-1-6s-15a-charger/,Charges LiHV packs from the wall.
+RVS LiPo storage bag,Safety,1,14.99,CAD,14.99,,,Quoted,https://rotorvillage.ca/rvs-lipo-storage-bag/,
+iFlight smart smoke stopper XT30/XT60,Safety,1,11.99,CAD,11.99,,,Quoted,https://rotorvillage.ca/iflight-smart-smoke-stopper-xt30-xt60/,First power-up after soldering.
+Transport Canada Basic exam + drone registration,Legal,2,10.17,CAD,20.34,,,Quoted,https://tc.canada.ca/en/aviation/drone-safety,Over 250 g: both required. $10.17 each.

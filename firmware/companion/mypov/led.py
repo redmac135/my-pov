@@ -5,11 +5,11 @@ Each state has a colour and a pattern so it can be read from a distance:
     BOOT        white breathing          Pi is starting
     READY       solid green              safe to hold, waiting for a command
     ARMING      amber fast blink         motors about to spin: hands clear
-    FLYING_OUT  blue chase (outward)     moving away from you
+    FLYING_OUT  blue double pulse        moving away from you
     HOLD        solid blue               holding position, framing the shot
     COUNTDOWN   white blink, speeding up photo in 3..2..1
     CAPTURE     full white flash         photo taken
-    RETURNING   cyan chase (inward)      coming back to you
+    RETURNING   cyan slow pulse          coming back to you
     LANDING     amber breathing          descending
     ERROR       red fast blink           mission aborted / pilot take over
     LOW_BATTERY red double blink         land soon
@@ -64,14 +64,41 @@ class _ConsolePixels:
         pass
 
 
-def _open_pixels(count, pin, brightness):
+class _RGBWPixels:
+    """Wraps an RGBW strip so the rest of the code can use (r, g, b)."""
+
+    def __init__(self, px):
+        self._px = px
+        self.n = len(px)
+
+    @staticmethod
+    def _w(c):
+        w = min(c)  # pull the shared white part onto the white die
+        return (c[0] - w, c[1] - w, c[2] - w, w)
+
+    def __setitem__(self, i, colour):
+        self._px[i] = self._w(colour)
+
+    def fill(self, colour):
+        self._px.fill(self._w(colour))
+
+    def show(self):
+        self._px.show()
+
+
+def _open_pixels(count, pin, brightness, rgbw=True):
     try:
         import board  # type: ignore
         import neopixel  # type: ignore
 
-        return neopixel.NeoPixel(
-            getattr(board, f"D{pin}"), count, brightness=brightness, auto_write=False
+        px = neopixel.NeoPixel(
+            getattr(board, f"D{pin}"),
+            count,
+            brightness=brightness,
+            auto_write=False,
+            pixel_order=neopixel.GRBW if rgbw else neopixel.GRB,
         )
+        return _RGBWPixels(px) if rgbw else px
     except Exception as exc:  # not on a Pi, or no root
         print(f"[led] hardware not available ({exc}); using console output")
         return _ConsolePixels(count)
@@ -82,9 +109,9 @@ def _scale(colour, k):
 
 
 class StatusLight:
-    def __init__(self, count=8, pin=18, brightness=0.6):
+    def __init__(self, count=1, pin=18, brightness=0.6, rgbw=True):
         self.n = count
-        self.px = _open_pixels(count, pin, brightness)
+        self.px = _open_pixels(count, pin, brightness, rgbw)
         self._state = State.OFF
         self._since = time.monotonic()
         self._lock = threading.Lock()
@@ -124,6 +151,14 @@ class StatusLight:
         self.px.fill(_scale(colour, k))
 
     def _chase(self, colour, hz, t, outward=True):
+        if self.n == 1:
+            # One LED: outward = quick double pulse, inward = slow pulse.
+            if outward:
+                ph = t % 1.0
+                self.px.fill(colour if ph < 0.12 or 0.25 < ph < 0.37 else _scale(colour, 0.1))
+            else:
+                self._breathe(colour, 0.8, t)
+            return
         pos = int(t * hz * self.n) % self.n
         if not outward:
             pos = self.n - 1 - pos

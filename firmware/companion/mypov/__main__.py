@@ -30,7 +30,7 @@ def main():
         cfg.mavlink_url = SIM_URL
         cfg.photo_dir = "./photos"
 
-    led = StatusLight(cfg.led_count, cfg.led_pin, cfg.led_brightness)
+    led = StatusLight(cfg.led_count, cfg.led_pin, cfg.led_brightness, cfg.led_rgbw)
     led.set(State.BOOT)
     try:
         if args.command == "led-test":

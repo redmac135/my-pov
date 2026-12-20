@@ -10,21 +10,21 @@ react to hand gestures.
 
 - **Safe near people.** Props fully enclosed in ducts. A bright status
   light shows what the drone is about to do. A pilot can always take over.
-- **Pocketable-ish.** Folds like a book to about 179 x 59 x 141 mm.
+- **Pocketable-ish.** Folds like a book to about 181 x 59 x 145 mm, with flat covers so it shelves like one.
 - **Buildable by a student.** Off-the-shelf parts from Canadian shops,
   3D-printed frame, open firmware (ArduPilot + Python).
 - **Open.** CAD, parts list and code all in this repo.
 
 ## How it works
 
-- **Frame:** a spine holds the electronics; two duct halves hinge off it.
+- **Frame:** a spine holds the electronics; two rounded duct pods hinge off it. Stop arms stop them at flat; thrust holds them there.
   Prop thrust holds the halves open in flight.
 - **Flight:** ArduPilot on a MicoAir H743 flight controller does all the
   stabilising and GPS position holding.
 - **Brain:** a Raspberry Pi Zero 2 W runs the mission (fly out, count
   down, shoot, return) and talks to ArduPilot over MAVLink.
 - **Camera:** Raspberry Pi Camera Module 3 Wide, fixed about 20 degrees down.
-- **Status light:** 8 RGB LEDs on the rear face, with a colour and pattern
+- **Status light:** one bright RGBW LED on the rear face, with a colour and pattern
   for each action.
 
 ## Roadmap
