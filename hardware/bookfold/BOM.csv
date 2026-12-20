@@ -29,3 +29,14 @@ ToolkitRC M6AC 1-6S 15A charger,Ground gear,1,88.99,CAD,88.99,,,Quoted,https://r
 RVS LiPo storage bag,Safety,1,14.99,CAD,14.99,,,Quoted,https://rotorvillage.ca/rvs-lipo-storage-bag/,
 iFlight smart smoke stopper XT30/XT60,Safety,1,11.99,CAD,11.99,,,Quoted,https://rotorvillage.ca/iflight-smart-smoke-stopper-xt30-xt60/,First power-up after soldering.
 Transport Canada Basic exam + drone registration,Legal,2,10.17,CAD,20.34,,,Quoted,https://tc.canada.ca/en/aviation/drone-safety,Over 250 g: both required. $10.17 each.
+Weller SP23LK 30W adjustable soldering iron kit,Tools,1,42.99,CAD,42.99,,,Quoted,https://www.canadiantire.ca/en/pdp/weller-sp23lk-30w-adjustable-temperature-soldering-iron-kit-7-pc-0586309p.html,"Adjustable to 400 C, stand included. About 350 C for the XT30 and battery pads, about 330 C for the FC, Pi and receiver pads."
+"RVS solder 63/37, 0.8 mm, 100 g",Tools,1,13.99,CAD,13.99,,,Quoted,https://rotorvillage.ca/rvs-solder-63-37-100g/,Leaded 63/37 is the easiest to learn on. Ventilate and wash hands after.
+Chip Quik no-clean flux pen 10 mL (CQ4LF),Tools,1,12.00,CAD,12.00,,,Estimate,https://www.digikey.ca/,Makes the big battery pads and the tiny UART pads take solder cleanly.
+"Mastercraft multimeter kit (meter, wire strippers, needle-nose pliers)",Tools,1,59.99,CAD,59.99,,,Quoted,https://www.canadiantire.ca/en/pdp/mastercraft-5-function-9-range-digital-multimeter-kit-with-carrying-case-wire-strippers-needlenose-pliers-0520064p.html,"Check for shorts before first power-up, set the BEC to 5 V, check pack voltage. Often on sale."
+iFlight hex driver kit 1.5/2/2.5/3 mm,Tools,1,18.99,CAD,18.99,,,Quoted,https://rotorvillage.ca/titanium-plated-hex-driver-tool-kit-1-5-2-2-5-3mm-4pcs,"1.5 mm for the M2 motor screws, 2.0 for M2.5 (Pi), 2.5 for M3 (FC)."
+Flush cutters + fine tweezers,Tools,1,15.00,CAD,15.00,,,Estimate,https://www.canadiantire.ca/,Trim wire; tweezers for the camera ribbon latch and small plugs. Not for the music wire (see README).
+Drill bits 2.5 mm and 7/64 in (2.8 mm),Tools,1,8.00,CAD,8.00,,,Estimate,https://www.canadiantire.ca/,Turned by hand to clean up printed pin holes.
+"26AWG silicone wire (per ft), red/black/yellow/white",Power,6,1.39,CAD,8.34,,,Quoted,https://rotorvillage.ca/26awg-silicone-wire-1-foot,"Signal and 5 V: BEC to Pi, Pi to FC UART, receiver, status LED."
+ToolKitRC XT60 female to XT30 male adapter,Ground gear,1,3.49,CAD,3.49,,,Quoted,https://rotorvillage.ca/toolkitrc-xt60-female-to-xt30-male-adapter,The M6AC charger output is XT60; the packs are XT30.
+Low-ESR capacitor 35 V 470 uF,Power,1,2.50,CAD,2.50,,,Estimate,https://rotorvillage.ca/,"Across the FC battery pads, only if the AIO box does not include one. Protects the ESC from voltage spikes."
+"Double-sided foam tape, small zip ties, Kapton tape",Frame,1,10.00,CAD,10.00,,,Estimate,https://www.canadiantire.ca/,"GPS and receiver mounting, wire tidy, insulation."

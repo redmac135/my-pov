@@ -63,7 +63,22 @@ to the T-Motor 1604 3800KV (same mount, sold at Rotor Village).
 `export/` has STL for printing and STEP for other CAD tools.
 
 Small parts are all in `BOM.csv`: hinge pins (music wire), 10 magnets (2 clasp, 8 open detent),
-CA glue, M2/M2.5/M3 screws, wire, XT30, heat shrink, strap.
+CA glue, M2/M2.5/M3 screws, 20 and 26 AWG wire, XT30, heat shrink, strap,
+capacitor, mounting tape.
+
+### Tools (also in `BOM.csv`, category Tools)
+
+Soldering iron with stand, 63/37 solder, flux pen, multimeter kit (with
+wire strippers and pliers), hex drivers 1.5/2.0/2.5 mm, flush cutters,
+tweezers, 2.5 mm and 7/64 in drill bits. Charging needs the XT60-to-XT30
+adapter (listed) because the charger output is XT60.
+
+Assumed you already have: a computer, a USB-C data cable (FC setup in
+Mission Planner) and a microSD card reader (to flash the Pi).
+
+**Cutting the music wire:** it is spring steel and will chip normal
+cutters. Cut it with a rotary-tool cut-off wheel (a university makerspace
+has one), or file a notch all the way round and snap it. Wear safety glasses.
 
 ## Joints and limits
 
@@ -118,12 +133,28 @@ drill rather than scaling the part.
 
 ## Printing
 
-- PETG, 0.4 mm nozzle, 3 walls (1.2 mm = the shell), 15% gyroid, 0.2 mm
-  layers.
-- Pods print open side down (flat on the bed) with no supports except under
-  the hinge knuckles. Spine prints floor down.
-- Ream the pin holes with a 2.6 mm (or 7/64 in) drill so the wire turns
-  freely in the pods and is a snug fit in the spine.
+**What to send the print shop:** just the STL files in `export/`. They
+turn STL into printer instructions (G-code) themselves, because G-code is
+specific to their printer and slicer, so there is nothing else to make.
+If they ask for STEP or 3MF instead, the STEP files are in the same folder.
+
+| File | Print | Orientation | Supports |
+|---|---|---|---|
+| `export/bookfold_duct_half.STL` | 2 (same part both sides) | open side down, hinge knuckles up | yes, under the hinge knuckles and stop arms only |
+| `export/bookfold_spine.STL` | 1 | floor down | none |
+| `export/bookfold_lid.STL` | 1 | flat plate down, lip up | none |
+
+Settings to tell them:
+
+- PETG, 0.4 mm nozzle, 0.2 mm layers, 3 walls (1.2 mm = the duct and rim
+  wall thickness), 15% gyroid infill.
+- **Print at 100% scale with no hole/XY compensation.** The holes are
+  already drawn oversize for normal PETG shrink (see Print tolerances).
+- About 200 g of PETG for the set. Biggest part is a pod, 174 x 103 x
+  32 mm, so it fits any normal bed (Prusa, Bambu, Ultimaker).
+
+After printing, turn the 2.5 mm / 7/64 in drill through the pin holes by
+hand so the wire turns freely in the pods and is snug in the spine.
 
 ## Design review (open items)
 
