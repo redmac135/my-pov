@@ -83,6 +83,30 @@ mate on its pin and a distance mate along it, plus an angle mate
   here; the physical stop arms are the real limit. To show it in the GUI,
   replace each angle mate with a Limit Angle mate, 0 to 90 deg.
 
+## Print tolerances (built into the CAD)
+
+The printed parts are modelled at their **print size**: holes are drawn
+oversize so they come out right after the usual FDM shrink of holes
+(about 0.1-0.2 mm on diameter in PETG). Print at 100% scale, no XY hole
+compensation in the slicer.
+
+| Fit | Drawn | Real part | Result |
+|---|---|---|---|
+| Hinge pin in pod knuckles | 2.8 mm | 3/32 in wire, 2.38 mm | free spin (~0.25 mm after print) |
+| Hinge pin in spine rods | 2.6 mm | 2.38 mm | snug; wick CA in at the spine ends to lock the pin |
+| Clasp magnet pocket | 6.7 mm x 2.8 deep | 6.35 x 2.54 mm | press/glue fit, sits flush |
+| Motor screws | 2.4 mm | M2 | clearance |
+| Motor shaft/bearing boss | 6.0 mm | ~5 mm boss | clearance |
+| Lid lip in spine bay | 172.2 x 48.2 | bay 172.8 x 48.8 | 0.3 mm per side slip fit |
+| Pod knuckle in spine gap | 20 mm wide | 21 mm gap | 0.5 mm per side axial |
+| Stop arm in wall slot | 20 mm | 21 mm | 0.5 mm per side |
+| Pod knuckle to spine rod | | | 0.5 mm radial |
+| FC standoffs | 2.5 mm | M3 | self-tapping |
+| Pi standoffs | 2.1 mm | M2.5 | self-tapping |
+
+If your printer runs tight, ream the pod pin holes with a 7/64 in (2.8 mm)
+drill rather than scaling the part.
+
 ## Printing
 
 - PETG, 0.4 mm nozzle, 3 walls (1.2 mm = the shell), 15% gyroid, 0.2 mm
