@@ -1,7 +1,7 @@
 # Thompson Innovation Fund application: my-pov
 
 **Applicant:** Ethan, 2nd-year Western Engineering student (principal investigator)
-**Funding requested:** $910 CAD
+**Funding requested:** $1,100 CAD
 **Repository:** https://github.com/redmac135/my-pov (MIT license)
 
 ## The idea
@@ -22,15 +22,17 @@ for the onboard Raspberry Pi.
 The prototype parts in `hardware/bookfold/BOM.csv`: flight controller,
 motors, ducted props, batteries, Raspberry Pi Zero 2 W, camera, GPS,
 receiver, status light, hardware, plus a radio, charger and LiPo safety
-gear. The frame prints on the Western Engineering printers.
+gear, and the tools and supplies to build it (soldering iron, hex
+drivers, solder, wire). The frame prints on the Western Engineering printers.
 
 | | CAD |
 |---|---|
-| Parts and ground gear (BOM) | $790 |
-| 15% spare for crash replacements | $120 |
-| **Total requested** | **$910** |
+| Parts, ground gear, tools and supplies (BOM) | $960 |
+| 15% spare for crash replacements | $140 |
+| **Total requested** | **$1,100** |
 
-(Without the radio, charger and LiPo gear: about $560.)
+Prices are from Canadian shops in December 2026, before tax and shipping.
+(Without the radio, charger and LiPo gear: about $720 before the spare.)
 
 ## How success will be measured
 

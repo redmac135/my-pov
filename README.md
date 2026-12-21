@@ -3,7 +3,7 @@
 An open-source, fold-up selfie drone: fully ducted props, a book-fold
 frame, ArduPilot for flying and a Raspberry Pi for the smart parts.
 
-![Book-fold drone, open](hardware/bookfold/images/bookfold_open_isometric.png)
+![Book-fold drone, open](hardware/bookfold/images/final/bookfold_assembly_isometric.png)
 
 | Folder | What's in it |
 |---|---|

@@ -2,18 +2,21 @@
 
 A quadcopter whose four 76 mm props sit fully inside rounded duct pods.
 The two pods hinge off a central spine and fold down like a book. Closed,
-the pod tops are flat covers, so it stands on a shelf like a book.
+the flat outer rims of the pods face out, so it stands on a shelf like a book.
 
-![Open](images/bookfold_open_isometric.png)
-![Half folded](images/bookfold_halfway_isometric.png)
-![Closed](images/bookfold_closed_isometric.png)
+![Open](images/final/bookfold_assembly_isometric.png)
+![Half folded](images/final/half_folded/bookfold_assembly_isometric.png)
+![Closed](images/final/closed/bookfold_assembly_isometric.png)
+
+More views (top, front, side, bottom, lid off) and the wiring layout are in
+`images/final/`.
 
 ## Size and weight
 
 | | Open | Closed |
 |---|---|---|
 | Length (front to back) | 181 mm | 181 mm |
-| Width | 236 mm | 59 mm (hinge pins); covers are 52 mm apart |
+| Width | 236 mm | 59 mm (hinge pins); pod faces are 52 mm apart |
 | Height (with battery) | 78 mm | 145 mm |
 
 - Motor layout 86 x 148 mm. 76 mm props in 80 mm bores (2 mm tip gap),
@@ -171,7 +174,8 @@ hand so the wire turns freely in the pods and is snug in the spine.
 1. **Thrust test first.** Bolt one motor + duct prop to a kitchen scale
    before ordering four. Target 280 g+ at full throttle.
 2. **Prop shaft.** Rotor Village lists the DT76 with a 5 mm hole; other
-   shops say 1.5 mm T-mount. Ask before ordering.
+   shops sell the DT76MMX3 V2 for 1.5 mm shafts with no adapter rings,
+   which matches the Xing2 1404. Ask before ordering.
 3. **Lid retention.** The lid lip locates it and the battery strap holds
    it, but the lid does not screw down yet. Add two M2 screws if it
    rattles.
@@ -188,3 +192,7 @@ hand so the wire turns freely in the pods and is snug in the spine.
    shelves like a book, just with a bump on the spine edge.
 7. **Flight control.** Non-square motor layout (86 x 148 mm) needs the
    ArduPilot motor matrix set and a PID tune.
+8. **Flight controller firmware.** ArduPilot documents the MicoAir743 V1
+   AIO and the MicoAir743v2 stack, but has no page for the V2 AIO 35A.
+   Ask MicoAir or Rotor Village which ArduPilot target it runs before
+   ordering.
