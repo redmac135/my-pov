@@ -143,8 +143,16 @@ If they ask for STEP or 3MF instead, the STEP files are in the same folder.
 | File | Print | Orientation | Supports |
 |---|---|---|---|
 | `export/bookfold_duct_half.STL` | 2 (same part both sides) | open side down, hinge knuckles up | yes, under the hinge knuckles and stop arms only |
-| `export/bookfold_spine.STL` | 1 | floor down | none |
+| `export/bookfold_spine.STL` | 1 | floor down | yes, under the floor (see note) |
 | `export/bookfold_lid.STL` | 1 | flat plate down, lip up | none |
+
+**Spine supports:** the two hinge rods hang 3.5 mm below the underside
+of the spine floor, so printed floor down the floor (about 176 x 45 mm)
+sits 3.5 mm above the bed with nothing under it. Ask for supports under
+the floor (tree or normal, touching the build plate only). The rods
+themselves print fine. Printed open side down instead, the floor becomes
+a 45 mm wide ceiling, which needs supports too, so floor down is still
+the better way.
 
 Settings to tell them:
 
