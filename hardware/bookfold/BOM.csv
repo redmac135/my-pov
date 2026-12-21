@@ -1,22 +1,22 @@
 item,category,qty,unit_price,currency,line_total_cad,weight_each_g,weight_in_air_g,price_status,source,notes
-MicoAir H743 V2 AIO 35A (FC + 4-in-1 ESC),Flight,1,105.99,CAD,105.99,10,10,Quoted,https://rotorvillage.ca/micoair-h743-v2-aio-35a/,"ArduPilot H7 all-in-one, 25.5 mm mount matches the spine standoffs."
+MicoAir H743 V2 AIO 35A (FC + 4-in-1 ESC),Flight,1,105.99,CAD,105.99,10,10,Quoted,https://rotorvillage.ca/micoair-h743-v2-aio-35a/,"ArduPilot H7 all-in-one, 25.5 mm mount matches the spine standoffs. ArduPilot's docs cover the V1 AIO and the V2 stack but not this V2 AIO: confirm the firmware target with MicoAir or Rotor Village before ordering."
 iFlight Xing2 1404 3800KV motor,Flight,4,21.99,CAD,87.96,8.5,34.0,Quoted,https://rotorvillage.ca/iflight-xing2-1404-3800kv-motor/,"9x9 M2 mount, 1.5 mm shaft. ~300 g thrust each on 4S with 3 in props."
-HQProp DT76MMX3 V2 ducted props (2CW+2CCW),Flight,3,3.99,CAD,11.97,12,12,Quoted,https://rotorvillage.ca/hqprop-duct-dt76mmx3-v2-2cw-2ccw/,76 mm for the 80 mm ducts (2 mm tip gap). Weight counts one set. Confirm 1.5 mm T-mount with Rotor Village before ordering.
-GNB 650mAh 4S 120C HV LiPo (XT30),Power,3,21.99,CAD,65.97,75,75,Quoted,https://rotorvillage.ca/gnb-650mah-4s-120c-hv-lipo-xt30,"63x30x21 mm, strapped to the lid centred ~5 mm forward of the spine centre (balance). Weight counts one pack."
+HQProp DT76MMX3 V2 ducted props (2CW+2CCW),Flight,3,3.99,CAD,11.97,12,12,Quoted,https://rotorvillage.ca/hqprop-duct-dt76mmx3-v2-2cw-2ccw/,"76 mm for the 80 mm ducts (2 mm tip gap). Weight counts one set. Rotor Village's listing says 5 mm shaft, but other shops sell the DT76MMX3 V2 for 1.5 mm shafts with no adapter rings: confirm with Rotor Village before ordering."
+GNB 650mAh 4S 120C HV LiPo (XT30),Power,3,21.99,CAD,65.97,70,70,Quoted,https://rotorvillage.ca/gnb-650mah-4s-120c-hv-lipo-xt30,"63x30x21 mm, strapped to the lid centred ~5 mm forward of the spine centre (balance). Weight counts one pack."
 Matek Micro BEC 6-60V (set to 5 V),Power,1,11.99,CAD,11.99,2,2,Quoted,https://rotorvillage.ca/matek-micro-bec-6-60v-5v-9v-12v/,"5 V for the Pi, camera and status LED (<1 A total)."
-Raspberry Pi Zero 2 W,Brain,1,21.0,CAD,21.0,10,10,Quoted,https://www.pishop.ca/product/raspberry-pi-zero-2-w/,"Companion computer: runs the firmware, talks MAVLink to the FC."
-microSD 32 GB Class 10,Brain,1,19.95,CAD,19.95,0.5,0.5,Quoted,https://www.pishop.ca/product/class-10-microsd-card-32-gb-blank/,Pi OS and photos.
-Raspberry Pi Camera Module 3 Wide,Camera,1,50.95,CAD,50.95,4,4,Quoted,https://www.pishop.ca/product/raspberry-pi-camera-module-3-wide/,"12 MP, 120 deg, autofocus. Fixed 20 deg down behind the front window."
+Raspberry Pi Zero 2 W,Brain,1,21.95,CAD,21.95,10,10,Quoted,https://www.pishop.ca/product/raspberry-pi-zero-2-w/,"Companion computer: runs the firmware, talks MAVLink to the FC. Limit 2 per order. Out of stock at PiShop and CanaKit on 2026-12-20: check again before ordering."
+microSD 32 GB Class 10,Brain,1,27.95,CAD,27.95,0.5,0.5,Quoted,https://www.pishop.ca/product/class-10-microsd-card-32-gb-blank/,Pi OS and photos. Any 32 GB Class 10 card from a local store (about $10-15) works just as well.
+Raspberry Pi Camera Module 3 Wide,Camera,1,50.95,CAD,50.95,4,4,Quoted,https://www.pishop.ca/product/raspberry-pi-camera-module-3-wide/,"12 MP, 120 deg, autofocus. Fixed 20 deg down behind the front window. Out of stock at PiShop on 2026-12-20: check again before ordering."
 "Raspberry Pi camera cable 22-pin to 15-pin, 200 mm",Camera,1,3.45,CAD,3.45,1,1,Quoted,https://www.raspberrypi.com/products/camera-cable/,Zero uses the small 22-pin connector. Official cable; PiShop is the Canadian approved reseller.
 GEPRC M10Q GPS + QMC5883L compass,Navigation,1,33.99,CAD,33.99,7.8,7.8,Quoted,https://rotorvillage.ca/geprc-m10q-gps/,"Position hold, return-to-home, fly-out-and-back. 22x22 mm, on the lid at the rear."
 RadioMaster RP1 V2 ELRS receiver,Control,1,27.99,CAD,27.99,2,2,Quoted,https://rotorvillage.ca/radiomaster-rp1-v2-tcxo-expresslrs-2-4ghz-receiver/,Manual control and safety override.
 "NeoPixel RGBW Mini Button PCB (pack of 10, 1 used)",Status light,1,8.45,CAD,8.45,0.5,0.5,Quoted,https://www.pishop.ca/product/neopixel-rgbw-mini-button-pcb-pack-of-10/,Single bright RGBW status light on the rear face; spares for repairs.
-Rare-earth disc magnet 1/4 x 1/10 in (99K31.01),Frame,12,0.82,CAD,9.84,0.6,6.0,Quoted,https://www.leevalley.com/en-ca/shop/hardware/rare-earth-magnets/magnets/disc/32065-rare-earth-circular-magnets,"2 book clasp (one per pod), 8 open-position detents (one in each stop arm + one under it in the spine floor), 2 spare. Pockets 6.7 mm."
-"K&S 3/32 in music wire, 36 in, pack of 2 (hinge pins)",Frame,1,5.49,CAD,5.49,12.2,12.2,Quoted,https://sunwardhobbies.ca/3-32-pack-of-2-music-wire-36-long-ks-engineering-506,Cut 2 pins at 176 mm. Holes are 2.6 mm.
-"M3 x 8 screws, 8 pack (FC)",Frame,1,1.58,CAD,1.58,1.5,1.5,Quoted,https://rotorvillage.ca/m3/,FC to spine standoffs.
-"M2 screws, 8 pack (motors, M2x6)",Frame,2,1.8,CAD,3.6,1,2,Quoted,https://rotorvillage.ca/,4 per motor. Keep to 6 mm so they do not touch the windings.
+Rare-earth disc magnet 1/4 x 1/10 in (99K31.01),Frame,12,0.88,CAD,10.56,0.6,6.0,Quoted,https://www.leevalley.com/en-ca/shop/hardware/rare-earth-magnets/magnets/disc/32065-rare-earth-circular-magnets,"2 book clasp (one per pod), 8 open-position detents (one in each stop arm + one under it in the spine floor), 2 spare. Pockets 6.7 mm."
+"K&S 3/32 in music wire, 36 in, pack of 2 (hinge pins)",Frame,1,5.49,CAD,5.49,12.2,12.2,Quoted,https://sunwardhobbies.ca/3-32-pack-of-2-music-wire-36-long-ks-engineering-506,Cut 2 pins at 176 mm. Holes are 2.6 mm. Out of stock online at Sunward Hobbies (Mississauga) on 2026-12-20; any hobby shop with a K&S rack carries it.
+"M3 x 8 screws, 8 pack (FC)",Frame,1,2.19,CAD,2.19,1.5,1.5,Quoted,https://rotorvillage.ca/m3/,FC to spine standoffs.
+"M2 x 6 mm button head screws, 8 pack (motors)",Frame,2,2.49,CAD,4.98,1,2,Quoted,https://rotorvillage.ca/m2-x-6mm-black-steel-button-head-screw-8pk/,4 per motor. Keep to 6 mm so they do not touch the windings.
 Brass M2.5 screw + standoff kit (Pi),Frame,1,17.95,CAD,17.95,2,2,Quoted,https://www.pishop.ca/,Pi Zero to spine standoffs; leftovers are spares.
-Amass XT30 pigtail,Power,1,2.79,CAD,2.79,2,2,Quoted,https://rotorvillage.ca/,Battery connector to the FC.
+"Amass ESC pigtail XT30 male, 150 mm",Power,1,2.79,CAD,2.79,2,2,Quoted,https://rotorvillage.ca/rotor-village-esc-pigtail-xt30-150mm-male/,Battery connector to the FC (mates with the pack's XT30).
 Rotor Village 200 mm grippy LiPo strap (2 pcs),Power,1,5.99,CAD,5.99,3,3,Quoted,https://rotorvillage.ca/rotor-village-200mm-grippy-lipo-strap-2pcs/,Through the lid slots.
 "3D-printed parts: spine, 2 duct pods, lid (PETG)",Frame,1,0,CAD,0,192,192,Estimate,Western Engineering,151 cm3 from the CAD at 1.27 g/cm3 (pods 61 g each). Free on uni printers.
 Canadian-made PETG+ filament 1 kg,Frame,1,24.99,CAD,24.99,,,Quoted,https://ca.robotshop.com/products/3d-printing-canada-usa-orange-canadian-made-petg-filament-175mm-1-kg,Reprints and iterations.
@@ -34,8 +34,8 @@ Flush cutters + fine tweezers,Equipment,1,15.00,CAD,15.00,,,Estimate,https://www
 Drill bits 2.5 mm and 7/64 in (2.8 mm),Equipment,1,8.00,CAD,8.00,,,Estimate,https://www.canadiantire.ca/,Turned by hand to clean up printed pin holes.
 "Wire strippers, 20-30 AWG",Equipment,1,15.00,CAD,15.00,,,Estimate,https://www.canadiantire.ca/,For the thin 26 AWG signal wire; replaces the strippers that came in the multimeter kit.
 "C-Bond thin CA glue, 60 g",Supplies,1,9.9,CAD,9.9,,,Quoted,https://www.leevalley.com/en-ca/shop/tools/supplies/adhesives/glue/119184-c-bond-thin-ca-glue,Magnets and pin ends. Same Lee Valley order as the magnets. Made in Canada.
-20 AWG silicone wire (per ft),Supplies,3,0.98,CAD,2.94,3,9,Quoted,https://rotorvillage.ca/20awg-silicone-wire-1-foot/,Battery leads and BEC feed.
-Heat shrink set,Supplies,1,7.99,CAD,7.99,,,Quoted,https://rotorvillage.ca/,
+20 AWG silicone wire (per ft),Supplies,3,1.39,CAD,4.17,3,9,Quoted,https://rotorvillage.ca/20awg-silicone-wire-1-foot/,Battery leads and BEC feed.
+"Heat shrink tube set, 280 pcs",Supplies,1,7.99,CAD,7.99,,,Quoted,https://rotorvillage.ca/heat-shrink-tube-set-280pcs/,
 "RVS solder 63/37, 0.8 mm, 100 g",Supplies,1,13.99,CAD,13.99,,,Quoted,https://rotorvillage.ca/rvs-solder-63-37-100g/,Leaded 63/37 is the easiest to learn on. Ventilate and wash hands after.
 Chip Quik no-clean flux pen 10 mL (CQ4LF),Supplies,1,12.00,CAD,12.00,,,Estimate,https://www.digikey.ca/,Makes the big battery pads and the tiny UART pads take solder cleanly.
 "26AWG silicone wire (per ft), red/black/yellow/white",Supplies,6,1.39,CAD,8.34,,,Quoted,https://rotorvillage.ca/26awg-silicone-wire-1-foot,"Signal and 5 V: BEC to Pi, Pi to FC UART, receiver, status LED."

@@ -63,7 +63,7 @@ sudo python3 -m mypov selfie
 ## ArduPilot setup notes
 
 - Frame: start with `FRAME_CLASS = 1` (Quad), `FRAME_TYPE = 1` (X). The motor
-  layout is a 86 x 144 mm rectangle, not a square, so roll and pitch tune
+  layout is a 86 x 148 mm rectangle, not a square, so roll and pitch tune
   differently; a custom matrix (`FRAME_CLASS = 15`, Lua) is the next step
   if the X mixer struggles.
 - Ducted props give weak yaw authority. Expect to raise yaw gains.

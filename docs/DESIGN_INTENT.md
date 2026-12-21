@@ -10,7 +10,7 @@ react to hand gestures.
 
 - **Safe near people.** Props fully enclosed in ducts. A bright status
   light shows what the drone is about to do. A pilot can always take over.
-- **Pocketable-ish.** Folds like a book to about 181 x 59 x 145 mm, with flat covers so it shelves like one.
+- **Pocketable-ish.** Folds like a book to about 181 x 59 x 145 mm, with flat sides so it shelves like one.
 - **Buildable by a student.** Off-the-shelf parts from Canadian shops,
   3D-printed frame, open firmware (ArduPilot + Python).
 - **Open.** CAD, parts list and code all in this repo.
