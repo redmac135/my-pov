@@ -88,8 +88,21 @@ has one), or file a notch all the way round and snap it. Wear safety glasses.
 ## Joints and limits
 
 `cad/bookfold_assembly.SLDASM`: spine fixed; each pod has a concentric
-mate on its pin and a distance mate along it, plus an angle mate
-(`Angle1`, `Angle2`) you can edit to see any fold position.
+mate on its pin, a distance mate along it, and a Limit Angle mate
+(0 to 90 deg), so you can drag the pods through the fold.
+
+No Lock mates. Every part is placed by how it is actually held:
+
+| Part | Mates |
+|---|---|
+| Hinge pins | concentric in the spine pin hole, centred on the spine (free to spin, like the real wire) |
+| Lid | lid flange coincident with the spine rim, centred on both axes (locating lip) |
+| Pi Zero 2W | board on the standoff top, concentric with one M2.5 hole, parallel to the spine |
+| Flight controller | concentric with one M3 hole, parallel to the spine, 5.6 mm (standoff top) above the spine datum |
+| Motors | base on the pod hub, concentric with the shaft hole, parallel to the pod (they fold with it) |
+| Battery, GPS | sitting on the lid, centred across it, 20 mm and 60 mm from the middle |
+| Status LED | against the rear wall, centred, 10 mm up |
+| Camera | three distance mates to the spine (unchanged) |
 
 - **Cannot pass flat.** Two stop arms on each pod reach through slots in
   the spine wall and rest on the spine floor when the pod is flat. Lift
@@ -106,9 +119,6 @@ mate on its pin and a distance mate along it, plus an angle mate
   on both sides). The thicker arms swing through windows in the spine walls.
 - **Closed.** One 1/4 in magnet in each pod's outer end pulls the two
   pods together (glue them in opposite poles facing).
-- SolidWorks limit-angle mates are not available through the CAD tool used
-  here; the physical stop arms are the real limit. To show it in the GUI,
-  replace each angle mate with a Limit Angle mate, 0 to 90 deg.
 
 ## Print tolerances (built into the CAD)
 
