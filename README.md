@@ -31,7 +31,7 @@ Setting up the Pi, wiring and ArduPilot parameters are in
 
 ## Docs
 
-- [Architecture](docs/architecture.md): flight controller, Pi, firmware modules, hardware, CI
+- [Architecture](docs/architecture.md): flight controller, Pi, firmware modules, hardware
 - [Design intent](docs/DESIGN_INTENT.md): goals, roadmap, rules
 - [Book-fold frame](hardware/bookfold/README.md): size, weight, lift and the parts list
 

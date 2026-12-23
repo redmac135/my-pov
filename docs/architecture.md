@@ -45,7 +45,3 @@ The Pi-only libraries (picamera2 and the NeoPixel driver) are imported only when
 ## Hardware
 
 `hardware/bookfold/` is the current frame: SolidWorks parts and assembly in `cad/`, STL and STEP exports in `export/`, renders in `images/final/`, and `BOM.csv` with every part, price, weight and shop. A central spine holds the electronics, and two duct pods hinge off it and fold down like a book. The earlier X-frame lives on the `hardware/x-frame-v1` branch.
-
-## CI
-
-`.github/workflows/ci.yml` runs when the firmware or a parts list changes: it byte-compiles every module, imports each one with pymavlink installed, loads the command line, and checks every `BOM.csv` row has every column. Nothing checks the CAD files, and nothing can check flight behaviour: that's what the simulator and test flights are for.
