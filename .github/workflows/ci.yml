@@ -1,0 +1,56 @@
+name: CI
+
+# Only the companion firmware and the parts list have anything to check; CAD and images don't.
+on:
+  pull_request:
+    paths: ["firmware/**", "hardware/**/BOM.csv", ".github/workflows/ci.yml"]
+  push:
+    branches: [dev]
+    paths: ["firmware/**", "hardware/**/BOM.csv", ".github/workflows/ci.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  firmware:
+    name: Companion firmware and parts list
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          # Raspberry Pi OS Trixie ships Python 3.13.
+          python-version: "3.13"
+      - name: Byte-compile every module
+        run: python -m compileall -q firmware/companion/mypov
+      # The Pi-only libraries (picamera2, the NeoPixel driver) are imported only when they're
+      # used, so everything else can load here.
+      - name: Install pymavlink
+        run: python -m pip install "pymavlink>=2.4.41"
+      - name: Import every module and load the command line
+        working-directory: firmware/companion
+        run: |
+          python -c "import mypov.config, mypov.fc, mypov.led, mypov.camera, mypov.mission"
+          python -m mypov --help
+      - name: Check every parts list row has every column
+        run: |
+          python - <<'PY'
+          import csv, pathlib, sys
+          bad = 0
+          for path in pathlib.Path("hardware").rglob("BOM.csv"):
+              rows = list(csv.reader(path.open(newline="", encoding="utf-8")))
+              width = len(rows[0])
+              for number, row in enumerate(rows[1:], start=2):
+                  if len(row) != width:
+                      print(f"::error file={path},line={number}::{len(row)} columns, expected {width}")
+                      bad += 1
+              print(f"{path}: {len(rows) - 1} rows")
+          sys.exit(1 if bad else 0)
+          PY
