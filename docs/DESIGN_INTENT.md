@@ -2,42 +2,57 @@
 
 ## What it is
 
-my-pov is an open-source selfie drone. You launch it, it flies a few metres
-away, takes your photo and comes back. Later it should follow you and
-react to hand gestures.
+my-pov is an open-source selfie drone for group photos. Put it on the floor,
+press a button on a small remote, and it flies up, finds the group and takes
+the picture.
+
+## Version 1
+
+1. Open it, switch it on and put it on the floor.
+2. Wait for the light on the front to turn green.
+3. Press a button on the remote. It takes off, looks for the group and
+   flies back until everyone fits in the picture.
+4. Press again: the light flashes a countdown, then it takes the photo.
+   Repeat as often as you like.
+5. Press the land button: it lands where it took off.
+
+The only controller is a RadioMaster Pocket radio: photo, land and kill.
+No phone app. The drone itself has only a power switch.
 
 ## Goals
 
-- **Safe near people.** Props fully enclosed in ducts. A bright status
-  light shows what the drone is about to do. A pilot can always take over.
-- **Pocketable-ish.** Folds like a book to about 181 x 59 x 145 mm, with flat sides so it shelves like one.
+- **Safe near people.** Props sit inside ducts. A light on the front shows
+  what the drone is about to do. The remote can take over or kill the motors
+  at any time.
+- **Works indoors.** A sensor looking at the floor holds position without
+  GPS. GPS is a bonus outdoors.
+- **Easy to store.** Folds like a book to 176 x 124 x 65 mm, flat on top,
+  nothing sticking up. Really off when switched off.
 - **Buildable by a student.** Off-the-shelf parts from Canadian shops,
   3D-printed frame, open firmware (ArduPilot + Python).
 - **Open.** CAD, parts list and code all in this repo.
 
 ## How it works
 
-- **Frame:** a spine holds the electronics; two rounded duct pods hinge off it. Stop arms stop them at flat; thrust holds them there.
-  Prop thrust holds the halves open in flight.
-- **Flight:** ArduPilot on a MicoAir H743 flight controller does all the
-  stabilising and GPS position holding.
-- **Brain:** a Raspberry Pi Zero 2 W runs the mission (fly out, count
-  down, shoot, return) and talks to ArduPilot over MAVLink.
-- **Camera:** Raspberry Pi Camera Module 3 Wide, fixed about 20 degrees down.
-- **Status light:** one bright RGBW LED on the rear face, with a colour and pattern
-  for each action.
+- **Frame:** a spine holds all the electronics; two duct pods hinge off it,
+  click open, and stop at flat. Lift pushes them harder against the stops.
+- **Flight:** ArduPilot on a MicoAir743 AIO flight controller, with a
+  floor sensor (position and height) and a compass.
+- **Brain:** a Raspberry Pi Zero 2 W finds people in the camera picture,
+  decides where to fly, and tells ArduPilot over MAVLink.
+- **Camera:** Raspberry Pi Camera Module 3 Wide, 15 degrees down.
+- **Status light:** one bright LED on the front, facing the group.
 
 ## Roadmap
 
-1. Build v1 and fly it manually.
-2. Selfie mission in the simulator, then outdoors.
-3. Person tracking with the Pi camera.
-4. Gesture commands.
-5. Cut weight; v2 frame.
+1. Print one pod and the spine; test the click, one motor's thrust and the compass.
+2. Build it and fly it by hand, then hold position indoors.
+3. Version 1 above, first in the simulator, then in a gym.
+4. Later: gestures, following one person, palm landing, toss launch.
 
 ## Not goals (for now)
 
-Video streaming to a phone, obstacle avoidance, staying under 250 g.
+Phone app or video streaming, obstacle avoidance, staying under 250 g.
 
 ## Rules
 

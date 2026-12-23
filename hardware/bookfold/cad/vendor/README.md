@@ -25,3 +25,5 @@ No manufacturer CAD exists for these, so the `reference/` parts were rebuilt in 
 - `ref_fc_micoair743_aio` – 36x36 board, 25.5 M3 holes, H743, USB-C, microSD, JST-SH, ESC MOSFETs underneath.
 - `ref_led_neopixel_rgbw_mini` – Ø9.1 PCB with 5050 RGBW LED.
 A fully detailed 1404 motor exists on GrabCAD (needs a free login) if you want to swap it in.
+
+`camera_module_3_wide.SLDPRT` is the official STEP above saved as one multi-body part, so the main assembly has no sub-assembly files to lose (an earlier `.SLDASM` import needed Pins/Shapes/Symbols sub-assemblies that were never saved).
