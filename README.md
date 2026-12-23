@@ -2,11 +2,13 @@
 
 An open-source, fold-up selfie drone: fully ducted props, a book-fold
 frame, ArduPilot for flying and a Raspberry Pi for the smart parts.
-Launch it, it flies a few metres away, takes your photo and comes back.
+Put it on the floor, press a button, and it flies up, finds the group and
+takes the photo. No phone app.
 
 ![Book-fold drone, open](hardware/bookfold/images/final/bookfold_assembly_isometric.png)
 
-Status: design complete, parts not yet bought, nothing flown yet.
+Status: frame designed and checked on the computer, parts not yet bought,
+nothing built or flown yet. The version 1 firmware is not written yet.
 
 | Folder | What's in it |
 |---|---|
